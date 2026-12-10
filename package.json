@@ -1,0 +1,11 @@
+{
+  "name": "nexatech-tienda",
+  "version": "1.0.0",
+  "description": "Sitio web académico para una tienda de tecnología con Bootstrap 4.",
+  "scripts": {
+    "start": "lite-server"
+  },
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
